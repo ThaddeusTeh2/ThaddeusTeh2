@@ -1,5 +1,5 @@
 # 💫 About Me:
-FullStack SWE & Data Science/Analyst Graduate @ Forward College <br><br> Currently working @ BabaChooChoo Sdn Bhd <br><br> -> horology.<br>-> tech.<br>-> motorsport.<br>-> fitness.<br>-> fashion.<br><br>you deserve a better browser: https://arc.net/gift/9a2bef54 <3<br><br>
+FullStack SWE & Data Science/Analyst Graduate @ Forward College <br><br> Currently working @ BabaChooChoo Sdn Bhd <br><br> -> horology.<br>-> tech.<br>-> motorsport.<br>-> fitness.<br>-> fashion.
 
 
 ## 🌐 Socials:
